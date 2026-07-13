@@ -9,10 +9,9 @@ Built during the **[ETH Zürich Robotics Summer School](https://robotics-summers
 stack on a **Unitree A2 quadruped** for a simulated **search-and-rescue mission**.
 
 > **Watch it run:** YOLO detections streaming in, artifacts confirmed and written to the
-> map. *(video below)*
+> map.
+
 https://github.com/user-attachments/assets/8c396cef-3dd2-46cd-845d-24b9078d9029
-
-
 
 ---
 
